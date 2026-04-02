@@ -60,7 +60,7 @@ class _HomeScreenState extends State<HomeScreen> {
       setState(() => _loading = true);
       try {
         await Supabase.instance.client.from('app_registrations').insert({
-          'app_name': 'app-1775160586958',
+          'app_name': 'app-1775160871585',
           'data': data,
         });
 
@@ -125,7 +125,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('app-1775160586958'), centerTitle: true),
+      appBar: AppBar(title: Text('app-1775160871585'), centerTitle: true),
       body: Stack(
         children: [
           SingleChildScrollView(
@@ -134,7 +134,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-        'Welcome to app-1775160586958',
+        'Welcome to app-1775160871585',
         style: TextStyle(
             fontSize: 24,
             fontWeight: FontWeight.bold,
